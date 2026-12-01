@@ -28,27 +28,27 @@
 [![wakatime](https://wakatime.com/badge/user/a4e47c62-40e5-4023-abb4-476c836af411.svg)](https://wakatime.com/@rysk)
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-578095%20lines%20of%20code-blue)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-578446%20lines%20of%20code-blue)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning    53 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   5.69% 
-🌆 Daytime    375 commits    ██████████░░░░░░░░░░░░░░░   40.28% 
-🌃 Evening    346 commits    █████████░░░░░░░░░░░░░░░░   37.16% 
-🌙 Night      157 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.86%
+🌞 Morning    53 commits     █░░░░░░░░░░░░░░░░░░░░░░░░   5.67% 
+🌆 Daytime    379 commits    ██████████░░░░░░░░░░░░░░░   40.53% 
+🌃 Evening    346 commits    █████████░░░░░░░░░░░░░░░░   37.01% 
+🌙 Night      157 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.79%
 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday       142 commits    ███░░░░░░░░░░░░░░░░░░░░░░   15.25% 
-Tuesday      100 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   10.74% 
-Wednesday    100 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   10.74% 
-Thursday     88 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.45% 
-Friday       79 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.49% 
-Saturday     135 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.5% 
-Sunday       287 commits    ███████░░░░░░░░░░░░░░░░░░   30.83%
+Monday       146 commits    ████░░░░░░░░░░░░░░░░░░░░░   15.61% 
+Tuesday      100 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   10.7% 
+Wednesday    100 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   10.7% 
+Thursday     88 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.41% 
+Friday       79 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.45% 
+Saturday     135 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.44% 
+Sunday       287 commits    ███████░░░░░░░░░░░░░░░░░░   30.7%
 
 ```
 
@@ -57,16 +57,16 @@ Sunday       287 commits    ███████░░░░░░░░░░�
 
 ```text
 🔥 Editors: 
-Claude Code              9 hrs 34 mins       █████████████░░░░░░░░░░░░   53.2% 
-cmux                     5 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   32.83% 
-ZedPreview               2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.54% 
-Zed                      15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.48% 
-Typora                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.67%
+Claude Code              11 hrs 23 mins      ████████████░░░░░░░░░░░░░   48.2% 
+cmux                     8 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   37.01% 
+ZedPreview               2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.76% 
+Typora                   48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.45% 
+Zed                      15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.12%
 
 ```
 
 
- Last Updated on 30/11/2026
+ Last Updated on 01/12/2026
 <!--END_SECTION:waka-->
 
 <!--
