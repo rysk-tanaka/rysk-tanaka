@@ -28,7 +28,7 @@
 [![wakatime](https://wakatime.com/badge/user/a4e47c62-40e5-4023-abb4-476c836af411.svg)](https://wakatime.com/@rysk)
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-578585%20lines%20of%20code-blue)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-580322%20lines%20of%20code-blue)
 
 **I'm a Night 🦉** 
 
@@ -57,16 +57,16 @@ Sunday       287 commits    ███████░░░░░░░░░░�
 
 ```text
 🔥 Editors: 
-Claude Code              12 hrs 50 mins      ██████████░░░░░░░░░░░░░░░   43.04% 
-cmux                     12 hrs 33 mins      ██████████░░░░░░░░░░░░░░░   42.06% 
-Typora                   2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   7.25% 
-ZedPreview               1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.64% 
-Codex Exec               25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.45%
+cmux                     13 hrs 54 mins      ██████████░░░░░░░░░░░░░░░   43.15% 
+Claude Code              13 hrs 5 mins       ██████████░░░░░░░░░░░░░░░   40.67% 
+Typora                   2 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.28% 
+ZedPreview               1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.2% 
+Codex Exec               23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.19%
 
 ```
 
 
- Last Updated on 03/12/2026
+ Last Updated on 04/12/2026
 <!--END_SECTION:waka-->
 
 <!--
