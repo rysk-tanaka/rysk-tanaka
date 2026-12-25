@@ -57,16 +57,16 @@ Sunday       287 commits    ███████░░░░░░░░░░�
 
 ```text
 🔥 Editors: 
-cmux                     9 hrs 19 mins       ██████████░░░░░░░░░░░░░░░   41.74% 
-Claude Code              9 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   40.6% 
-ZedPreview               2 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.31% 
-Typora                   44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.31% 
-Zed                      23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.72%
+cmux                     8 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   43.11% 
+Claude Code              8 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   40.23% 
+ZedPreview               1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   9.25% 
+Typora                   54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.47% 
+Zed                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.04%
 
 ```
 
 
- Last Updated on 24/12/2026
+ Last Updated on 25/12/2026
 <!--END_SECTION:waka-->
 
 <!--
